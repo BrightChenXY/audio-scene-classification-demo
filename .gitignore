@@ -1,0 +1,30 @@
+# Python-generated files
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Models
+*.pth
+
+# Dataset
+*.zip
+*.rar
+
+# OS
+.DS_Store
+__MACOSX/
+
+# Virtual environments
+.venv/
+
+# Vim
+.*.un~
+*.un~
+.*.swp
+*.swp
+*~
+
+# VScode
+.vscode/
