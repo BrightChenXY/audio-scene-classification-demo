@@ -78,13 +78,9 @@ main.ipynb
 ```
 
 The notebook includes:
-
 - Dataset loading
-
 - Model initialization
-
 - Training loop
-
 - Validation and inference
 
 ## 💾 Model Checkpoints
@@ -95,9 +91,7 @@ You may train the model locally and save checkpoints as needed.
 ## 📌 Notes
 
 - Please refer to ```dataset/small_set_complete/meta.txt``` for dataset information.
-
 - The code is written for educational and research purposes.
-
 - The project follows best practices for open-source Python projects.
 
 ## 📜 License
